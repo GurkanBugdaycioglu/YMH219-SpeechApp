@@ -98,7 +98,8 @@ public partial class MainForm : Form
             Minimum = -10,
             Maximum = 10,
             Value = 0,
-            TickFrequency = 2
+            TickFrequency = 2,
+            AutoSize = false
         };
         _lblRateValue = new Label { Text = "0", Location = new Point(346, 62), Size = new Size(40, 22), Font = new Font("Segoe UI", 9f, FontStyle.Bold) };
         _trkRate.ValueChanged += (s, e) =>
